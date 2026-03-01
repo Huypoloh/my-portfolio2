@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Мой сайт</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+  <h3>БАРСУК - ЭТО БОГДАН</h3>
+  </div>
+
+  <h1>я выполняю задание</h1>
+  <p>Это мой первый HTML-документ.</p>
+
+  <h2>Обо мне</h2>
+  <p>Меня зовут ignorit, я хочу зарабатывать на фрилансе.</p>
+
+  <button class="btn" id="contactBtn">Нажми сюда и ничего не произойдёт</button>
+<p id="message"></p>
+
+  <h2>Мои цели</h2>
+  <ul>
+    <li>Научиться делать сайты</li>
+    <li>Сделать портфолио</li>
+    <li>Взять первый заказ 💰</li>
+    <li>научиться делать деньги на фрилансе</li>
+  </ul>
+
+  <h2>Мои навыки</h2>
+  <ul>
+    <li>я умею добавлять пункт списка</li>
+    <li>больше я ничего не умею</li>
+
+  <script>
+  const btn = document.getElementById('contactBtn');
+  const message = document.getElementById('message');
+
+  btn.addEventListener('click', () => {
+    message.textContent = 'ну я же сказал что ничего не произойдёт, Барсук Барсук';
+  });
+</script>
+</body>
+</html>
